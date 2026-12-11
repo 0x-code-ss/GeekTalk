@@ -3,8 +3,8 @@
 package storage
 
 import (
-	"github.com/hiyashbansal/GeekTalk/internal/identity"
-	"github.com/hiyashbansal/GeekTalk/internal/protocol"
+	"github.com/opencodeiiita/GeekTalk/internal/identity"
+	"github.com/opencodeiiita/GeekTalk/internal/protocol"
 )
 
 // Store is the only thing that touches disk.

@@ -5,8 +5,8 @@ package peer
 import (
 	"time"
 
-	"github.com/hiyashbansal/GeekTalk/internal/identity"
-	"github.com/hiyashbansal/GeekTalk/internal/protocol"
+	"github.com/opencodeiiita/GeekTalk/internal/identity"
+	"github.com/opencodeiiita/GeekTalk/internal/protocol"
 )
 
 // Peer is a connected remote node.

@@ -7,8 +7,8 @@ import (
 	"context"
 	"net"
 
-	"github.com/hiyashbansal/GeekTalk/internal/identity"
-	"github.com/hiyashbansal/GeekTalk/internal/protocol"
+	"github.com/opencodeiiita/GeekTalk/internal/identity"
+	"github.com/opencodeiiita/GeekTalk/internal/protocol"
 )
 
 // Conn is an authenticated, encrypted connection to one remote node.

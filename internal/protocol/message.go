@@ -3,7 +3,7 @@
 package protocol
 
 import (
-	"github.com/hiyashbansal/GeekTalk/internal/identity"
+	"github.com/opencodeiiita/GeekTalk/internal/identity"
 )
 
 // Version is the wire protocol version sent in the handshake.

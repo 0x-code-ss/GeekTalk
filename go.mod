@@ -1,3 +1,3 @@
-module github.com/hiyashbansal/GeekTalk
+module github.com/opencodeiiita/GeekTalk
 
 go 1.23

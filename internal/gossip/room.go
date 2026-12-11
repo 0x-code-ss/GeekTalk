@@ -3,8 +3,8 @@
 package gossip
 
 import (
-	"github.com/hiyashbansal/GeekTalk/internal/identity"
-	"github.com/hiyashbansal/GeekTalk/internal/protocol"
+	"github.com/opencodeiiita/GeekTalk/internal/identity"
+	"github.com/opencodeiiita/GeekTalk/internal/protocol"
 )
 
 // Room is one chat topic shared across the network.
