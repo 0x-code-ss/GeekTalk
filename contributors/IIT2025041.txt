@@ -1,0 +1,9 @@
+Name: Tejasv Lata
+College: IIIT Allahabad
+Roll Number: IIT2025041
+Branch: IT
+Year: 2nd
+GitHub Username: tejasv01
+Go Version: go1.27.5
+Track I'm Interested In: Backend / Systems
+One Line About Yourself: I start by LARPing like I know a topic until the rabbit hole pulls me in and I end up actually learning the whole thing.
