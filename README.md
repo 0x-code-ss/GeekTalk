@@ -34,7 +34,6 @@ internal/
   tui/               bubbletea UI
   api/               local control socket
 contributors/        one <roll_number>.txt per contributor (Issue #0)
-docs/                ISSUES.md, protocol spec, threat model
 scripts/             multi-node local demo
 testdata/vectors/    crypto test vectors
 ```
@@ -46,7 +45,6 @@ The core interfaces are already committed so work can happen in parallel:
 ## Contributing
 
 Start with **Issue #0**, then read [CONTRIBUTING.md](CONTRIBUTING.md) for claim rules and code rules.
-The full issue plan is in [docs/ISSUES.md](docs/ISSUES.md).
 
 | Level  | Points |
 |--------|--------|
