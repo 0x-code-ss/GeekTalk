@@ -1,0 +1,9 @@
+Name: Utkarsh Kumar
+College: IIIT Allahabad
+Roll Number: BDI2026007
+Branch: Dual Degree IT
+Year: 1st
+GitHub Username: UtkarshCodecom
+Go Version: go version go1.27.5 darwin/arm64
+Track I'm Interested In: ML/DL, Robotics & IoT (already done web and app dev)
+One Line About Yourself: Coding since class 7, always learning a few years ahead, hackathon winner, now exploring ML, robotics and IoT.
