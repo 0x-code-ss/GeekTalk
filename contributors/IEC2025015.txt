@@ -1,0 +1,9 @@
+Name: Garv Arora
+College: IIIT allahabad
+Roll Number: IEC2025015
+Branch: ECE 
+Year: 2026
+GitHub Username: Suddokusnake
+Go Version: 1.27.5
+Track I'm Interested In: Full stack
+One Line About Yourself: Got rejected in geekhaven blockchain interview

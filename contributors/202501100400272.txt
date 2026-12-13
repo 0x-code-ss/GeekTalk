@@ -1,0 +1,10 @@
+
+Name: Sajal Vaish
+College: KIET Deemed to be University
+Roll Number: 202501100400272
+Branch: CSE-AIML
+Year: 2nd Year
+GitHub Username: vaishsajal82
+Go Version: go version go1.27.5 darwin/arm64
+Track I'm Interested In: Crypto
+One Line About Yourself: A developer passionate about AI/ML, full-stack development, blockchain, and open-source technologies.

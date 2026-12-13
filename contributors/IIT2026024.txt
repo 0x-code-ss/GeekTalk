@@ -1,0 +1,9 @@
+Name: ABHINAV KUMAR 
+College: IIITA
+Roll Number: IIT2026024
+Branch: INFORMATION TECHNOLOGY
+Year: 2026 - 2030
+GitHub Username: kumarabhinav21
+Go Version: go version go1.26.8 linux/amd64
+Track I'm Interested In: AI/ML , CYBERSECURITY, CP 
+One Line About Yourself: I am a Fresher at IIITA . Exploring different feild in tech . Thank you!!
