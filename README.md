@@ -33,6 +33,7 @@ internal/
   storage/           bbolt persistence, offline queue
   tui/               bubbletea UI
   api/               local control socket
+contributors/        one <roll_number>.txt per contributor (Issue #0)
 docs/                ISSUES.md, protocol spec, threat model
 scripts/             multi-node local demo
 testdata/vectors/    crypto test vectors
@@ -44,24 +45,11 @@ The core interfaces are already committed so work can happen in parallel:
 
 ## Contributing
 
-1. Pick an open issue from [docs/ISSUES.md](docs/ISSUES.md) or the issue tracker. Check its *blocked by* list first.
-2. Comment to get assigned, then branch from `main`.
-3. `go vet ./... && go test -race ./...` must pass.
-4. Open a PR referencing the issue. Merge needs green CI plus one maintainer review.
+Start with **Issue #0**, then read [CONTRIBUTING.md](CONTRIBUTING.md) for claim rules and code rules.
+The full issue plan is in [docs/ISSUES.md](docs/ISSUES.md).
 
-### Rules
-
-- **No hand-rolled crypto.** Use `crypto/*` and `golang.org/x/crypto`. Design happens at the protocol level.
-- Serialization that gets signed or hashed must be deterministic.
-- Crypto PRs must pass the vectors in `testdata/vectors`.
-- Tests, fuzzing and docs earn bonus points.
-
-## Points
-
-| Level  | Points | Label       |
-|--------|--------|-------------|
-| Easy   | 10     | `points-10` |
-| Medium | 20-30  | `points-20` |
-| Hard   | 40+    | `points-40` |
-
-Topic labels: `good-first-issue`, `crypto`, `p2p`, `tui`, `protocol`, `testing`, `docs`.
+| Level  | Points |
+|--------|--------|
+| Easy   | 10     |
+| Medium | 20-30  |
+| Hard   | 40+    |
