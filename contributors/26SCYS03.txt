@@ -1,0 +1,9 @@
+Name: Aditya
+College: G H Raisoni International Skill Tech University, Pune
+Roll Number: 26SCYS03
+Branch: B.Tech CSE (Cybersecurity)
+Year: 1st Year
+GitHub Username: NotAditya01
+Go Version: go version go1.27.5 linux/amd64
+Track I'm Interested In: Crypto
+One Line About Yourself: First-year cybersecurity student exploring cryptography, decentralized systems, and open source.
