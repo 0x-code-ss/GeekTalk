@@ -1,0 +1,9 @@
+Name: Nitish Gautam
+College: IIIT Vadodara
+Roll Number: 202504521088
+Branch: B.S. Artificial Intelligence & Machine Learning
+Year: 2nd
+GitHub Username: nitishgautam48
+Go Version: go version go1.24.7 linux/amd64
+Track I'm Interested In: Crypto
+One Line About Yourself: Hustler
