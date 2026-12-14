@@ -1,0 +1,9 @@
+﻿Name: Jaynil Baman
+College: MNNIT Allahabad
+Roll Number: 20253074
+Branch: CSE
+Year: 2nd Year
+GitHub Username: bamanjaynil
+Go Version: go version go1.23.6 linux/amd64
+Track I'm Interested In: Distributed Systems & Networking
+One Line About Yourself: 2nd-year CSE student interested in systems programming, Go, and peer-to-peer protocols.
