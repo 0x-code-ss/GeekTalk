@@ -1,0 +1,9 @@
+Name: Ashfin Prem
+College: University College of Engineering, Trivandrum
+Roll Number: 41523404045
+Branch: Computer Science and Engineering
+Year: 4th Year
+GitHub Username: ashfinashfi
+Go Version: go version go1.27.4 windows/amd64
+Track I'm Interested In: Crypto
+One Line About Yourself: Final-year B.Tech CSE student passionate about cybersecurity, cryptography, and resilient networked systems.
