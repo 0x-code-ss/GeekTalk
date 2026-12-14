@@ -1,0 +1,9 @@
+Name: Kota Aasrita
+College: IIIT Sri City
+Roll Number: S20240030382
+Branch: AI & Data Science
+Year: 3rd
+GitHub Username: Aasritha6
+Go Version: 1.27
+Track I'm Interested In: Testing / Docs
+One Line About Yourself: Fell into the Tech hole and never came back
