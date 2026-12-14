@@ -1,0 +1,9 @@
+Name: Daksh
+College: ATLAS SkillTech University
+Roll Number: 2609073
+Branch: CS with AI & ML
+Year: 1st Year
+GitHub Username: IntellectDaksh
+Go Version: go1.27.4
+Track I'm Interested In: Backend / Distributed Systems
+One Line About Yourself: 1st year CS (AI & ML) student who enjoys building developer tools and systems software.
