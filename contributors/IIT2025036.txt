@@ -1,0 +1,9 @@
+Name: Kushagra Raghuvanshi
+College: IIIT Allahabad
+Roll Number: IIT2025036
+Branch: Information Technology
+Year: 2nd Year
+GitHub Username: Taskmaster-afk
+Go Version: go version go1.27.5-X:nodwarf5 linux/amd64
+Track I'm Interested In: P2P
+One Line About Yourself: Undergraduate CS student at IIIT Allahabad interested in systems programming, Go, and open-source development.
