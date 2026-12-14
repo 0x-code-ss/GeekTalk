@@ -1,0 +1,9 @@
+Name: jatin
+College: IIIT Allahabad
+Roll Number: iit2025101
+Branch: IT
+Year: 2nd Year
+GitHub Username: thenix09
+Go Version: go1.27.5
+Track I'm Interested In: Backend Development
+One Line About Yourself: I am passionate about coding, technology and open-source development.
