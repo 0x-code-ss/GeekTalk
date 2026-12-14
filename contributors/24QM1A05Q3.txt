@@ -1,0 +1,9 @@
+Name: Lakshmi Pranay Tej Ravulakol
+College: KG REDDY COLLEGE OF ENGINEERING AND TECHNOLOGY
+Roll Number: 24QM1A05Q3
+Branch: CSE
+Year: 3rd Yr
+GitHub Username: Pranay207
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: Testing
+One Line About Yourself: CSE student contributing to OpenCode'26 through GitHub as Pranay207.
