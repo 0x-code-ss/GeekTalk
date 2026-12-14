@@ -1,0 +1,9 @@
+Name:praveen lohar
+College:IIITA
+Roll Number:IEC2026041
+Branch:ECE
+Year:1st
+GitHub Username:iec2026041-dot
+Go Version:go version go1.27.5 windows/amd64
+Track I'm Interested In:Crypto
+One Line About Yourself: im a freshie interested in cp as of now and actively looking for more fun stuff in this field.
