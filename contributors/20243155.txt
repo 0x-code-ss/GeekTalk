@@ -1,0 +1,9 @@
+Name: Mahak Garg
+College: MNNIT Allahabad
+Roll Number: 20243155
+Branch: CSE
+Year: 3rd Year
+GitHub Username: mahak01garg
+Go Version: go version go1.27.5 darwin/arm64
+Track I'm Interested In: Crypto
+One Line About Yourself: Interested in cryptography, DSA, software development, and open-source contributions.
