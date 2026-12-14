@@ -1,0 +1,9 @@
+Name: Prakhar Gupta
+College: IIIT Allahabad
+Roll Number: IIT2026086
+Branch: IT
+Year: 1st
+GitHub Username: prakhar81980
+Go Version: 1.27.5
+Track I'm Interested In: FOSS, Cybersec, Webdev, Appdev, CC, Gamedev, AI/ML, Blockchain
+One Line About Yourself: I have goldfish memory
