@@ -1,0 +1,11 @@
+Name: abhishek srivastava
+College: iiit allahabad
+Roll Number: iec2026024
+Branch: ece
+Year: 1st year
+GitHub Username: striktacular
+Go Version: go version go1.26.11-X:nodwarf5 linux/amd64
+
+Track I'm Interested In:
+One Line About Yourself: idk shit about go , just learnt about it
+
