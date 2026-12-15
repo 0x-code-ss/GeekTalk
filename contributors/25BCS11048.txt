@@ -1,0 +1,9 @@
+Name: Parv Arhatia
+College: Chandigarh University
+Roll Number: 25BCS11048
+Branch: CSE
+Year: 2nd
+GitHub Username: parvarh26
+Go Version: go version go1.27.3 darwin/arm64
+Track I'm Interested In: Technology & Product Development (Full-Stack Development, AI/ML, and Product Building)
+One Line About Yourself: CSE undergrad who loves building real-world solutions, exploring technology, solving problems, and turning ideas into products.
