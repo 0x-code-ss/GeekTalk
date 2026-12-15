@@ -1,0 +1,10 @@
+Name: Tejinderpal Singh
+College: IIITV
+Roll Number: 202451161
+Branch: CSE
+Year: Third year
+GitHub Username: Tejinder105
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: P2P
+One Line About Yourself: Third-year CSE student interested in open-source software and technology.
+
