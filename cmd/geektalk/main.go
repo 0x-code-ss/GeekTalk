@@ -1,7 +1,7 @@
 // Command geektalk is a serverless, end-to-end encrypted terminal chat.
 //
-// The cobra command tree (identity, start, chat, dm, peers, history) is
-// issue #1. Until then this binary only proves the module builds.
+// The command tree is built with Cobra, with placeholder subcommands
+// ready for functionality implemented in future issues.
 package main
 
 import (
@@ -10,6 +10,8 @@ import (
 )
 
 func main() {
-	fmt.Fprintln(os.Stderr, "geektalk: CLI not implemented yet (see issue #1)")
-	os.Exit(1)
+	if err := newRootCmd().Execute(); err != nil {
+		fmt.Fprintf(os.Stderr, "geektalk: %v\n", err)
+		os.Exit(1)
+	}
 }
