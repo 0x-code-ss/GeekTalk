@@ -1,0 +1,9 @@
+Name: Md Affan Ali
+College: United Institute of Technology Naini Prayagraj
+Roll Number: 2402841530042
+Branch: B.Tech CSE(AIML)
+Year: 3rd Year
+GitHub Username: iaffaan
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: Testing
+One Line About Yourself: I'm a third-year CSE student interested in finding edge cases and writing tests for GeekTalk.
