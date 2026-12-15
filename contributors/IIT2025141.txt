@@ -1,0 +1,9 @@
+﻿Name: Vala Jay
+College: Indian Institute of Information Technology, Allahabad
+Roll Number: IIT2025141
+Branch: Information Technology
+Year: 2nd Year
+GitHub Username: ValaJay7
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: Testing
+One Line About Yourself: I enjoy coding, exploring new technologies, solving problems, and continuously learning new skills.
