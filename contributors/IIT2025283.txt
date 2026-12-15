@@ -1,0 +1,9 @@
+Name: Pranshu Sethi
+College: IIIT Allahabad
+Roll Number: IIT2025283
+Branch: IT
+Year: 2nd
+GitHub Username: iampranshusethi
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: Crypto
+One Line About Yourself: 2nd-year IT student who wants to see how end-to-end encryption actually works under the hood, and how it can feel simple in a terminal UI.
