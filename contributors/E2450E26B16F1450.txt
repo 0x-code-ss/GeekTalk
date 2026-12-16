@@ -1,0 +1,9 @@
+Name: Shlok Sangwan
+College: Ajeenkya DY Patil University
+Roll Number: E2450E26B16F1450
+Branch: CSE (AI)
+Year: 1st Year
+GitHub Username: shloksangwan
+Go Version: go version go1.27.4 darwin/arm64
+Track I'm Interested In: Testing
+One Line About Yourself: First-year CSE (AI) student who builds web apps with Node.js and Express.
